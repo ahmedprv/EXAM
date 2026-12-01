@@ -1,2 +1,2 @@
-Notes du projet
+Notes generales du projet
 Ajout d'une ligne dans le guide.

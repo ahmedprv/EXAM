@@ -1,1 +1,2 @@
 Notes du projet
+Ajout d'une ligne dans le guide.

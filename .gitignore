@@ -1,0 +1,6 @@
+.env
+*.pem
+tmp_perso/
+notes_privees.txt
+*.log
+*.tmp
